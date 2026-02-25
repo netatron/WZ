@@ -1,0 +1,65 @@
+═══════════════════════════════════════════════════════════════
+  POTWIERDZENIE PRZENOŚNOŚCI APLIKACJI
+═══════════════════════════════════════════════════════════════
+
+✓ WSZYSTKIE PLIKI SĄ PRZENOŚNE
+
+Aplikacja może być rozpakowana i uruchomiona w DOWOLNYM katalogu
+na DOWOLNYM komputerze z Windows.
+
+───────────────────────────────────────────────────────────────
+
+📁 STRUKTURA PLIKÓW (wszystkie względne):
+
+✓ install.bat          - używa cd /d "%~dp0" (katalog skryptu)
+✓ run.bat              - używa cd /d "%~dp0" (katalog skryptu)
+✓ run_test.bat         - używa cd /d "%~dp0" (katalog skryptu)
+✓ check_installation.bat - używa cd /d "%~dp0" (katalog skryptu)
+✓ run_hidden.vbs       - używa WScript.ScriptFullName (katalog skryptu)
+
+───────────────────────────────────────────────────────────────
+
+🔧 ŚCIEŻKI W PLIKACH:
+
+Wszystkie ścieżki są WZGLĘDNE do katalogu aplikacji:
+- venv\                    (środowisko wirtualne)
+- app.py                   (główna aplikacja)
+- requirements.txt         (zależności)
+- .env                     (konfiguracja)
+- *.log                    (logi)
+
+───────────────────────────────────────────────────────────────
+
+✅ CO ZOSTAŁO SPRAWDZONE:
+
+1. ✓ Brak hardcodowanych ścieżek (C:\Users\, Desktop, itp.)
+2. ✓ Wszystkie pliki .bat używają %~dp0
+3. ✓ Plik .vbs używa WScript.ScriptFullName
+4. ✓ Wszystkie ścieżki są względne
+5. ✓ Instalacja działa w dowolnym katalogu
+6. ✓ Uruchomienie działa w dowolnym katalogu
+
+───────────────────────────────────────────────────────────────
+
+📦 JAK UŻYWAĆ (dla klienta):
+
+1. Rozpakuj aplikację do DOWOLNEGO katalogu
+   Przykłady:
+   - C:\Aplikacje\WZ_Ekstraktor\
+   - D:\Moje Programy\WZ\
+   - C:\Users\Jan\Desktop\WZ\
+   - DOWOLNY inny katalog
+
+2. Uruchom install.bat (jednorazowo)
+
+3. Uruchom run.bat (za każdym razem)
+
+───────────────────────────────────────────────────────────────
+
+⚠️ WAŻNE:
+
+- NIE przenoś pojedynczych plików - zawsze przenoś CAŁY folder
+- Folder "venv" musi pozostać w tym samym katalogu co pliki .bat
+- Plik .env musi pozostać w katalogu głównym aplikacji
+
+───────────────────────────────────────────────────────────────

@@ -1,0 +1,92 @@
+═══════════════════════════════════════════════════════════════
+  INSTRUKCJA INSTALACJI - EKSTRAKTOR WZ - NETATRON
+═══════════════════════════════════════════════════════════════
+
+📋 WYMAGANIA PRZED INSTALACJĄ
+───────────────────────────────────────────────────────────────
+
+⚠️ WAŻNE: Przed uruchomieniem install.bat musisz mieć zainstalowany Python!
+
+1. Pobierz Python 3.9 lub nowszy:
+   https://www.python.org/downloads/
+
+2. Podczas instalacji ZAZNACZ opcję:
+   ☑ "Add Python to PATH"
+   (To jest BARDZO WAŻNE - bez tego aplikacja nie zadziała!)
+
+3. Po zainstalowaniu Pythona przejdź do kroku poniżej.
+
+───────────────────────────────────────────────────────────────
+
+📋 INSTALACJA (JEDNORAZOWA)
+───────────────────────────────────────────────────────────────
+
+1. Uruchom plik: install.bat
+   - Kliknij dwukrotnie na plik install.bat
+   - Instalacja jest automatyczna i trwa kilka minut
+   - Po zakończeniu zobaczysz komunikat o sukcesie
+
+2. Skonfiguruj klucz API:
+   - Otwórz plik .env w notatniku
+   - Wklej swój klucz API OpenAI:
+     OPENAI_API_KEY=twoj_klucz_api_tutaj
+   - Zapisz plik
+
+3. Gotowe! Instalacja jest trwała i nie wymaga powtarzania.
+
+═══════════════════════════════════════════════════════════════
+
+▶️ URUCHOMIENIE APLIKACJI
+───────────────────────────────────────────────────────────────
+
+1. Kliknij dwukrotnie na plik: run.bat
+   - Aplikacja uruchomi się automatycznie
+   - Przeglądarka otworzy się automatycznie
+   - Terminal zniknie po uruchomieniu
+
+2. Aplikacja będzie dostępna pod adresem:
+   http://localhost:8501
+
+═══════════════════════════════════════════════════════════════
+
+⚠️ WAŻNE INFORMACJE
+───────────────────────────────────────────────────────────────
+
+✓ Instalacja jest JEDNORAZOWA - nie musisz jej powtarzać
+✓ Aplikacja działa PO RESTARCIE komputera - venv jest trwały
+✓ NIE USUWAJ folderu "venv" - zawiera zainstalowane pakiety
+✓ NIE USUWAJ pliku ".env" - zawiera konfigurację API
+
+═══════════════════════════════════════════════════════════════
+
+🔧 ROZWIĄZYWANIE PROBLEMÓW
+───────────────────────────────────────────────────────────────
+
+Jeśli aplikacja nie działa:
+
+1. Uruchom: check_installation.bat
+   - Sprawdzi czy instalacja jest kompletna
+   - Pokaże co może być nie tak
+
+2. Uruchom: run_test.bat
+   - Uruchomi aplikację w widocznym oknie
+   - Zobaczysz błędy jeśli występują
+
+3. Sprawdź plik: streamlit_output.log
+   - Zawiera logi z uruchomienia aplikacji
+
+4. Jeśli problemy nadal występują:
+   - Uruchom ponownie: install.bat
+   - To nie usunie istniejących danych, tylko zaktualizuje
+
+═══════════════════════════════════════════════════════════════
+
+📞 WSPARCIE
+───────────────────────────────────────────────────────────────
+
+W razie problemów sprawdź:
+- README.md - pełna dokumentacja
+- check_installation.bat - weryfikacja instalacji
+- streamlit_output.log - logi aplikacji
+
+═══════════════════════════════════════════════════════════════

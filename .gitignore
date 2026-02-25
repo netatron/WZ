@@ -1,0 +1,43 @@
+# Środowisko wirtualne
+venv/
+env/
+ENV/
+
+# Pliki konfiguracyjne z kluczami API
+.env
+
+# Pliki logów
+*.log
+streamlit_output.log
+
+# Pliki Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Pliki Streamlit
+.streamlit/
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+
+# Pliki IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Pliki tymczasowe
+*.tmp
+*.temp
+
+# Wrażliwe dane
+credentials*
+*.json
+
+# Pliki danych
+excele/
+wyniki/
